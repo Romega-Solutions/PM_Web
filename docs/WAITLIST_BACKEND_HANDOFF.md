@@ -55,7 +55,7 @@ Required backend source:
 
 ## Launch boundary
 
-Backend waitlist capture does not create an app account, dating profile, match request, matching session, checkout, payment record, verified badge, or paid access.
+Backend waitlist capture does not create an app account, member profile, match request, matching session, checkout, payment record, verified badge, or paid access.
 
 Do not treat backend waitlist capture as public-ready until:
 

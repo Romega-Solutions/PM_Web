@@ -9,6 +9,12 @@ const faqData = [
     answer:
       "Not yet. PinayMate is opening in stages. Join the waitlist to hear first when it opens on your phone.",
   },
+    {
+    question: "Is PinayMate a dating app?",
+    status: "What PinayMate is",
+    answer:
+      "PinayMate is a place for Filipinas and people from abroad to get to know each other as equals. Some members find friendship and some find a partner; that is up to the two of you. PinayMate is not a marriage or introduction agency. We do not arrange marriages or sell introductions to anyone.",
+  },
   {
     question: "What do I share when I join?",
     status: "Email only",
@@ -19,7 +25,7 @@ const faqData = [
     question: "Can I pay or make a profile today?",
     status: "No payment today",
     answer:
-      "No. This website lets you join updates or share interest. Your app account, dating profile, matches, checkout, and payments stay inside the app access flow.",
+      "No. This website lets you join updates or share interest. Your app account, member profile, matches, checkout, and payments stay inside the app access flow.",
   },
   {
     question: "How does profile review work?",
@@ -56,7 +62,7 @@ const Faqs = () => {
             </h3>
             <p className="mt-2 text-[15px] leading-relaxed text-mauve">
               Use support for waitlist, verification, access timing, or
-              partnership questions. Support can explain current access and
+              business partnership questions. Support can explain current access and
               next steps, but it cannot create accounts, profiles, matches,
               checkout sessions, or payment records from this website.
             </p>
