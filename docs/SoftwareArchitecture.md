@@ -26,7 +26,7 @@ This site is a companion to PM_App. PM_Web should convert interest and set expec
 - `src/components/sections/Hero.tsx` presents the launch-stage value proposition and primary CTA.
 - `src/components/sections/About.tsx`, `Features.tsx`, and `Membership.tsx` explain trust, product direction, and membership intent.
 - `src/components/sections/Faqs.tsx`, `Download.tsx`, and `Footer.tsx` handle common launch questions, waitlist/download intent, support contact, and legal links.
-- `src/components/modals/LegalModal.tsx` displays Terms, Privacy, and safety/legal copy in the web experience.
+- `src/components/pages/Legal.tsx` renders the Terms of Service at `/terms` and the Privacy Policy at `/privacy`; the wording lives in `src/content/legal.ts` and matches the app's Terms and Privacy screens.
 - `public/` stores static assets referenced by the Vite app.
 
 ## Data and Integration Boundaries
@@ -71,7 +71,7 @@ Release proof should also include desktop and mobile browser smoke evidence for:
 
 - hero and primary waitlist CTA
 - mobile menu open/close behavior
-- legal modal open/close behavior
+- `/terms` and `/privacy` load directly and on refresh
 - footer/support/legal links
 - no horizontal overflow on mobile
 - final production domain and mailbox routing
