@@ -42,12 +42,12 @@ const Download = () => {
           <span className="pm-mat" aria-hidden="true" />
           <div className="pm-join-photo">
             <img
-              src="/images/evening-string-lights-800.webp"
-              srcSet="/images/evening-string-lights-800.webp 800w, /images/evening-string-lights-1200.webp 1200w"
+              src="/images/evening-friends-together-800.webp"
+              srcSet="/images/evening-friends-together-800.webp 800w, /images/evening-friends-together-1200.webp 1200w"
               sizes="(min-width: 1024px) 440px, 88vw"
               width={800}
               height={1200}
-              alt="A couple under string lights in the evening"
+              alt="Two friends hugging and smiling in a warmly lit restaurant"
               loading="lazy"
               decoding="async"
             />

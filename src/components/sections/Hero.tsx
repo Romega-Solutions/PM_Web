@@ -23,7 +23,7 @@ const previewRows = [
   {
     icon: IconShieldCheck,
     label: "Profile",
-    value: "Reviewed before matching",
+    value: "Reviewed before it is shown",
   },
   {
     icon: IconMessageCircleHeart,
@@ -111,12 +111,12 @@ const Hero = () => {
           <div className="pm-mat" aria-hidden="true" />
           <div className="pm-arch">
             <img
-              src="/images/hero-golden-hour-800.webp"
-              srcSet="/images/hero-golden-hour-800.webp 800w, /images/hero-golden-hour-1600.webp 1600w"
+              src="/images/hero-friends-golden-hour-800.webp"
+              srcSet="/images/hero-friends-golden-hour-800.webp 800w, /images/hero-friends-golden-hour-1600.webp 1600w"
               sizes="(min-width: 1024px) 420px, 86vw"
               width={800}
               height={1200}
-              alt="A couple embracing in a field at golden hour"
+              alt="Friends talking and laughing outdoors at golden hour"
               fetchPriority="high"
             />
           </div>
