@@ -117,7 +117,8 @@ const DeleteAccount: React.FC = () => {
             Delete your PinayMate account
           </h1>
           <p className="mt-3 max-w-2xl leading-7 text-mauve">
-            PinayMate is the Filipino dating app from Romega Solutions. Ask us
+            PinayMate is an app from Romega Solutions where Filipinas and
+            people from abroad connect. Ask us
             to delete your account and the personal data linked to it in either
             way below. Support reviews each request, so deletion is not instant.
           </p>

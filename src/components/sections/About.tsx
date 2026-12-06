@@ -9,7 +9,7 @@ const benefits = [
   {
     icon: IconAdjustmentsHorizontal,
     title: "Say what you're looking for",
-    copy: "Your profile leads with relationship goals, family plans and lifestyle, so you meet people who want the same thing.",
+    copy: "Your profile leads with your values, interests and what you hope to find, so you meet people who want the same things.",
     image: "/images/intent-smile-800.webp",
     alt: "A couple smiling together by the water",
   },
@@ -81,7 +81,7 @@ const About = () => {
             className="max-w-xl text-sm leading-6 text-mauve"
           >
             Membership links collect interest only. They do not create a
-            dating profile, start matching, or open checkout.
+            member profile, start matching, or open checkout.
           </p>
         </div>
       </div>
@@ -99,7 +99,7 @@ const About = () => {
         />
         <div className="mx-auto w-full max-w-[1360px] px-5 py-10 sm:px-6 lg:px-8 lg:py-14 xl:px-16">
           <p className="pm-reveal max-w-[14em] font-lora-medium text-[26px] leading-tight text-balance lg:text-4xl">
-            Made for Filipina and foreigner introductions.
+            A bridge between the Philippines and the world.
           </p>
           <p className="pm-reveal mt-2 max-w-md text-base text-blush">
             Clear about location, culture and expectations from the start.

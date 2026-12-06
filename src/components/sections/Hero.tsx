@@ -18,7 +18,7 @@ const previewRows = [
   {
     icon: IconUserHeart,
     label: "Looking for",
-    value: "A serious relationship",
+    value: "A genuine connection",
   },
   {
     icon: IconShieldCheck,
@@ -42,23 +42,23 @@ const Hero = () => {
         <div className="max-w-2xl">
           <p className="pm-kicker pm-enter mb-4 flex items-center gap-2 text-[15px] font-dm-sans-semibold text-rosas">
             <span className="pm-diamond" aria-hidden="true" />
-            Filipino-first dating, opening soon
+            Filipino-first, opening soon
           </p>
 
           <h1
             className="pm-enter font-lora-medium text-[2.5rem] leading-[1.08] tracking-[-0.022em] text-balance text-plum sm:text-6xl lg:text-[4rem]"
             style={{ animationDelay: "80ms" }}
           >
-            Dating with intent, safety, and respect.
+            Real people. Shared values. Meaningful connections.
           </h1>
 
           <p
             className="pm-enter mt-5 max-w-xl text-lg leading-[1.55] text-mauve sm:text-xl"
             style={{ animationDelay: "160ms" }}
           >
-            A dating app for Filipinas and foreigners who want a real
-            relationship. Join the waitlist and we&apos;ll tell you when it
-            opens on your phone.
+            A place for Filipinas and people from abroad to get to know each other
+            and build a genuine connection. Join the waitlist and we&apos;ll
+            tell you when it opens on your phone.
           </p>
 
           <div
@@ -102,7 +102,7 @@ const Hero = () => {
             style={{ animationDelay: "380ms" }}
           >
             Takes about a minute by email, with no profile created and
-            no payment on this page. This website does not create a dating
+            no payment on this page. This website does not create a member
             profile, start matching, open checkout, or collect payment.
           </p>
         </div>

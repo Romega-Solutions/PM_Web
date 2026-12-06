@@ -19,13 +19,13 @@ const waitlistLinks = [
     href: launchEmailLinks.iosWaitlist,
     label: "Join iOS waitlist",
     ariaLabel:
-      "Join the PinayMate iOS waitlist by email without creating an app account, dating profile, match request, or payment record",
+      "Join the PinayMate iOS waitlist by email without creating an app account, member profile, match request, or payment record",
   },
   {
     href: launchEmailLinks.androidWaitlist,
     label: "Join Android waitlist",
     ariaLabel:
-      "Join the PinayMate Android waitlist by email without creating an app account, dating profile, match request, or payment record",
+      "Join the PinayMate Android waitlist by email without creating an app account, member profile, match request, or payment record",
   },
 ];
 
@@ -104,7 +104,7 @@ const Download = () => {
                       aria-live="polite"
                     >
                       Opens your email app with a platform-only waitlist message. No
-                      app account, dating profile, match request, matching session,
+                      app account, member profile, match request, matching session,
                       checkout, payment record, precise location, or matching data is
                       created from this page. The form above is the primary waitlist
                       path; email stays available as another direct option.
@@ -126,8 +126,7 @@ const Download = () => {
                     <div className="grid gap-1 sm:grid-cols-[7rem_1fr] sm:gap-4">
                       <dt className="font-dm-sans-semibold text-plum">Waitlist</dt>
                       <dd>
-                        It is a waitlist signal, not a live membership, app account,
-                        dating profile, match request, matching session, checkout
+                        It is a waitlist signal, not a live membership, app account, member profile, match request, matching session, checkout
                         step, or payment record.
                       </dd>
                     </div>
