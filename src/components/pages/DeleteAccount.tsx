@@ -20,8 +20,9 @@ const emailSteps = [
   "Support may reply to that address to confirm the request is yours.",
 ];
 
-// DRAFT: the wording and time periods below are proposals for Duane to
-// approve before this page goes live.
+// DRAFT: the wording and time periods below follow the Privacy Policy
+// ("Keeping and deleting it" in src/content/legal.ts, draft of December 7,
+// 2026) and wait for Sir Robbie's and Sir Duane's approval. Change them together.
 const deletedData = [
   "Your profile details, photos, and preferences",
   "Your city and account settings",
@@ -30,22 +31,26 @@ const deletedData = [
 
 const keptData = [
   "Reports, blocks, and moderation records that involve other members, kept for safety and fraud prevention",
-  "The result of an age or identity check (passed or not, and the date), never a copy of your ID",
+  "The result of an age or identity check (passed or not, and the date). Your verification selfie and photo ID are not kept with it",
   "Records we must keep to meet legal obligations",
 ];
 
 const retentionDraft = [
   {
-    label: "Active systems",
-    value: "Your data is removed after support approves the request.",
+    label: "Your account data",
+    value: "Within 30 days of your request, we delete or anonymize your profile, photos, and messages.",
+  },
+  {
+    label: "Verification selfie and photo ID",
+    value: "Deleted within 30 days after the review is finished, unless we need them to investigate fraud.",
   },
   {
     label: "Backups",
     value: "Copies in backups are removed on a schedule that is still being confirmed.",
   },
   {
-    label: "Safety, fraud, and legal records",
-    value: "Kept only where the law requires it or for safety and fraud prevention.",
+    label: "Safety records",
+    value: "Reports and blocks may be kept for up to 3 years to protect members, and longer only if the law requires it.",
   },
 ];
 
@@ -161,7 +166,15 @@ const DeleteAccount: React.FC = () => {
             </h2>
             <p className="mt-3 max-w-2xl leading-7 text-mauve">
               Support checks that the request comes from the account owner and
-              may contact you before closing it. Some records may be kept for the reasons below.
+              may contact you before closing it. Some records may be kept for the
+              reasons below. Read the full{" "}
+              <a
+                href="/privacy"
+                className={`rounded text-rosas underline underline-offset-4 hover:text-plum ${focusRing}`}
+              >
+                Privacy Policy
+              </a>
+              .
             </p>
           </section>
 
