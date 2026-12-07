@@ -1,8 +1,8 @@
 // Terms of Service and Privacy Policy for the website's /terms and /privacy pages.
 //
 // The "app" sections match PM_App app/(auth)/terms.tsx and app/(auth)/privacy.tsx
-// word for word (draft wording of December 7, 2026, pending Sir Robbie's and
-// Sir Duane's approval). The "website" sections cover only this website, the
+// word for word (wording of December 7, 2026, approved by Sir Robbie on
+// December 7, 2026). The "website" sections cover only this website, the
 // waitlist, and cookies. Legal-sensitive: change the app sections in both
 // repos together, and only with their approval.
 import { SUPPORT_EMAIL } from "../lib/launchEmailLinks";
