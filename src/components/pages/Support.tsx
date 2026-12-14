@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
 import {
   IconAlertTriangle,
   IconArrowLeft,
@@ -7,7 +7,6 @@ import {
   IconTrash,
 } from "@tabler/icons-react";
 import Footer from "../sections/Footer";
-import LegalModal from "../modals/LegalModal";
 import { SUPPORT_EMAIL, launchEmailLinks } from "../../lib/launchEmailLinks";
 
 const PAGE_TITLE = "Help and support | PinayMate";
@@ -22,8 +21,6 @@ const focusRing =
 const linkRow = `flex min-h-14 items-center gap-3 rounded-[14px] border border-line bg-white px-4 py-3 text-left text-plum transition-colors hover:border-rosas ${focusRing}`;
 
 const Support: React.FC = () => {
-  const [legalType, setLegalType] = useState<"privacy" | "terms" | null>(null);
-
   useEffect(() => {
     document.title = PAGE_TITLE;
     document
@@ -186,11 +183,7 @@ const Support: React.FC = () => {
                 />
                 <span className="font-dm-sans-semibold">Delete your account</span>
               </a>
-              <button
-                type="button"
-                onClick={() => setLegalType("privacy")}
-                className={linkRow}
-              >
+              <a href="/privacy" className={linkRow}>
                 <IconFileText
                   size={20}
                   stroke={1.75}
@@ -198,12 +191,8 @@ const Support: React.FC = () => {
                   aria-hidden="true"
                 />
                 <span className="font-dm-sans-semibold">Privacy notice</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setLegalType("terms")}
-                className={linkRow}
-              >
+              </a>
+              <a href="/terms" className={linkRow}>
                 <IconFileText
                   size={20}
                   stroke={1.75}
@@ -211,21 +200,13 @@ const Support: React.FC = () => {
                   aria-hidden="true"
                 />
                 <span className="font-dm-sans-semibold">Terms</span>
-              </button>
+              </a>
             </div>
           </section>
         </div>
       </main>
 
       <Footer />
-
-      {legalType && (
-        <LegalModal
-          isOpen
-          onClose={() => setLegalType(null)}
-          type={legalType}
-        />
-      )}
     </div>
   );
 };

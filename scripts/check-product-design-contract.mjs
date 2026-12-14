@@ -320,14 +320,16 @@ const requiredFiles = [
     ],
   },
   {
-    path: "src/components/modals/LegalModal.tsx",
+    path: "src/content/legal.ts",
     markers: [
       "We use website waitlist and support information",
-      "may offer waitlist and support access",
-      "do not guarantee member identity, behavior, relationship outcomes, or personal safety",
+      "PinayMate is not a marriage or introduction agency",
+      "You must be at least 18 years old",
+      "the report includes that conversation",
+      "Philippine Data Privacy Act of 2012",
       "do not guarantee immediate app access",
-      "do not guarantee member identity",
-      "Use caution and do not send money, passwords, codes, or private documents",
+      "cannot guarantee another member's identity, behavior, or intent",
+      "Never send money, passwords, codes, or private documents",
     ],
   },
   {
