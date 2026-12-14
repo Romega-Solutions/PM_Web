@@ -18,12 +18,12 @@ const previewRows = [
   {
     icon: IconUserHeart,
     label: "Looking for",
-    value: "A serious relationship",
+    value: "A genuine connection",
   },
   {
     icon: IconShieldCheck,
     label: "Profile",
-    value: "Reviewed before matching",
+    value: "Reviewed before it is shown",
   },
   {
     icon: IconMessageCircleHeart,
@@ -42,23 +42,23 @@ const Hero = () => {
         <div className="max-w-2xl">
           <p className="pm-kicker pm-enter mb-4 flex items-center gap-2 text-[15px] font-dm-sans-semibold text-rosas">
             <span className="pm-diamond" aria-hidden="true" />
-            Filipino-first dating, opening soon
+            Filipino-first, opening soon
           </p>
 
           <h1
             className="pm-enter font-lora-medium text-[2.5rem] leading-[1.08] tracking-[-0.022em] text-balance text-plum sm:text-6xl lg:text-[4rem]"
             style={{ animationDelay: "80ms" }}
           >
-            Dating with intent, safety, and respect.
+            Real people. Shared values. Meaningful connections.
           </h1>
 
           <p
             className="pm-enter mt-5 max-w-xl text-lg leading-[1.55] text-mauve sm:text-xl"
             style={{ animationDelay: "160ms" }}
           >
-            A dating app for Filipinas and foreigners who want a real
-            relationship. Join the waitlist and we&apos;ll tell you when it
-            opens on your phone.
+            A place for Filipinas and people from abroad to get to know each other
+            and build a genuine connection. Join the waitlist and we&apos;ll
+            tell you when it opens on your phone.
           </p>
 
           <div
@@ -102,7 +102,7 @@ const Hero = () => {
             style={{ animationDelay: "380ms" }}
           >
             Takes about a minute by email, with no profile created and
-            no payment on this page. This website does not create a dating
+            no payment on this page. This website does not create a member
             profile, start matching, open checkout, or collect payment.
           </p>
         </div>
@@ -111,12 +111,12 @@ const Hero = () => {
           <div className="pm-mat" aria-hidden="true" />
           <div className="pm-arch">
             <img
-              src="/images/hero-golden-hour-800.webp"
-              srcSet="/images/hero-golden-hour-800.webp 800w, /images/hero-golden-hour-1600.webp 1600w"
+              src="/images/hero-friends-golden-hour-800.webp"
+              srcSet="/images/hero-friends-golden-hour-800.webp 800w, /images/hero-friends-golden-hour-1600.webp 1600w"
               sizes="(min-width: 1024px) 420px, 86vw"
               width={800}
               height={1200}
-              alt="A couple embracing in a field at golden hour"
+              alt="Friends talking and laughing outdoors at golden hour"
               fetchPriority="high"
             />
           </div>

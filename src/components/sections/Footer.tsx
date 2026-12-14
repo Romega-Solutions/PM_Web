@@ -62,14 +62,14 @@ const Footer: React.FC = () => {
                     PinayMate
                   </span>
                   <span className="text-sm font-dm-sans-medium text-blush">
-                    Filipino-first dating platform
+                    Real people. Meaningful connections.
                   </span>
                 </div>
               </div>
 
               <p className="max-w-sm text-[15px] leading-relaxed text-blush">
-                PinayMate helps people approach Filipino dating with clearer
-                intent, safer introductions, and more respectful first steps.
+                PinayMate helps Filipinas and people from abroad get to know each
+                other with honesty, respect and safety in mind.
               </p>
 
               <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-blush">
@@ -179,7 +179,7 @@ const Footer: React.FC = () => {
                 className="text-brand"
                 aria-hidden="true"
               />
-              Built for safer introductions
+              Built for respectful connections
             </p>
           </div>
         </div>

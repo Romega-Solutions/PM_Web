@@ -58,7 +58,7 @@ const requiredMarkers = [
   {
     label: "website does not create profiles, matching, checkout, or payment",
     pattern:
-      /does\s+not\s+create\s+a\s+dating\s+profile[\s\S]{0,120}start\s+matching[\s\S]{0,120}open\s+checkout[\s\S]{0,120}collect\s+payment/i,
+      /does\s+not\s+create\s+a\s+member\s+profile[\s\S]{0,120}start\s+matching[\s\S]{0,120}open\s+checkout[\s\S]{0,120}collect\s+payment/i,
   },
   {
     label: "membership interest is not checkout",
@@ -105,12 +105,12 @@ const requiredMarkers = [
   {
     label: "app-store access is not guaranteed before availability proof",
     pattern:
-      /do not guarantee immediate app access, paid membership availability, app-store availability, or live dating functionality/i,
+      /do not guarantee immediate app access, paid membership availability, app-store availability, or live app features/i,
   },
   {
     label: "waitlist email is platform-only and does not create profile data",
     pattern:
-      /platform-only waitlist message[\s\S]{0,260}No\s+app\s+account,[\s\S]{0,120}dating\s+profile,[\s\S]{0,120}match\s+request,[\s\S]{0,120}matching\s+session,[\s\S]{0,120}checkout,[\s\S]{0,120}payment\s+record,[\s\S]{0,120}precise\s+location,[\s\S]{0,120}matching\s+data\s+is\s+created/i,
+      /platform-only waitlist message[\s\S]{0,260}No\s+app\s+account,[\s\S]{0,120}member\s+profile,[\s\S]{0,120}match\s+request,[\s\S]{0,120}matching\s+session,[\s\S]{0,120}checkout,[\s\S]{0,120}payment\s+record,[\s\S]{0,120}precise\s+location,[\s\S]{0,120}matching\s+data\s+is\s+created/i,
   },
   {
     label: "waitlist helper records interest only",
@@ -140,7 +140,7 @@ const requiredMarkers = [
   {
     label: "final waitlist CTA does not create profile, matching, or payment",
     pattern:
-      /No\s+app\s+account,[\s\S]{0,120}dating\s+profile,[\s\S]{0,120}match\s+request,[\s\S]{0,120}matching\s+session,[\s\S]{0,120}checkout,[\s\S]{0,120}payment\s+record[\s\S]{0,160}created from this page/i,
+      /No\s+app\s+account,[\s\S]{0,120}member\s+profile,[\s\S]{0,120}match\s+request,[\s\S]{0,120}matching\s+session,[\s\S]{0,120}checkout,[\s\S]{0,120}payment\s+record[\s\S]{0,160}created from this page/i,
   },
   {
     label: "final waitlist note is not membership, match request, or checkout",
@@ -155,7 +155,7 @@ const requiredMarkers = [
   {
     label: "membership interest email is not checkout and does not create a profile",
     pattern:
-      /plan-interest email only[\s\S]{0,180}does not create an app[\s\S]{0,120}account,[\s\S]{0,120}dating profile,[\s\S]{0,120}match request,[\s\S]{0,120}matching session,[\s\S]{0,120}checkout step,[\s\S]{0,120}payment record/i,
+      /plan-interest email only[\s\S]{0,180}does not create an app[\s\S]{0,120}account,[\s\S]{0,120}member profile,[\s\S]{0,120}match request,[\s\S]{0,120}matching session,[\s\S]{0,120}checkout step,[\s\S]{0,120}payment record/i,
   },
   {
     label: "membership interest helper avoids checkout and private data",
@@ -170,7 +170,7 @@ const requiredMarkers = [
   {
     label: "about membership links are interest-only",
     pattern:
-      /Membership links collect interest only[\s\S]{0,180}do not create[\s\S]{0,80}dating profile[\s\S]{0,160}start matching[\s\S]{0,160}open checkout/i,
+      /Membership links collect interest only[\s\S]{0,180}do not create[\s\S]{0,80}member profile[\s\S]{0,160}start matching[\s\S]{0,160}open checkout/i,
   },
   {
     label: "FAQ support email avoids sensitive data collection",
@@ -279,6 +279,16 @@ const forbiddenLiveClaims = [
     label: "absolute safety or identity guarantee",
     pattern:
       /\b(?:guaranteed|guarantee)\s+(?:safe|safety|identity|real identities|verified profiles|verified users|matches|love)\b/i,
+  },
+  {
+    label: "introductions or matchmaking offered as a service (RA 10906 risk)",
+    pattern:
+      /\b(?:(?:Filipina|Filipino|foreigner|safer|paid)\s+(?:and\s+foreigner\s+)?introductions|(?:we|PinayMate)\s+(?:will\s+)?(?:match|introduce|pair)\s+you|find\s+(?:a|your)\s+(?:Filipina\s+)?(?:wife|bride)|mail[-\s]?order)\b/i,
+  },
+  {
+    label: "plan or access split by nationality or gender",
+    pattern:
+      /\b(?:for\s+Filipinas,\s+no\s+payment|Filipina\s+(?:access|waitlist)|foreigners?\s+(?:pay|plan)|free\s+for\s+(?:Filipinas|women))\b/i,
   },
   {
     label: "background-check claim",
