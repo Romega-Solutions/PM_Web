@@ -6,13 +6,13 @@ import {
 
 const plans = [
   {
-    id: "filipina-waitlist",
+    id: "free-waitlist",
     name: "Free",
-    emailName: "Filipina Waitlist",
+    emailName: "Free Waitlist",
     price: "Free waitlist",
-    priceDetail: "For Filipinas, no payment step",
+    priceDetail: "Free to join, no payment step",
     plannedPrice: null,
-    subject: "PinayMate waitlist - Filipina access",
+    subject: "PinayMate waitlist - Free plan",
     cta: "Join free waitlist",
     features: ["Launch update emails", "Profile setup guidance", "Profile review"],
   },
@@ -50,7 +50,7 @@ const plans = [
 
 const launchBoundaries = [
   "No card or charge",
-  "No app account or dating profile created",
+  "No app account or member profile created",
   "Matching starts in the app",
 ];
 
@@ -117,7 +117,7 @@ const Membership = () => {
                 <a
                   href={buildPlanInterestEmailHref(plan.emailName, plan.subject)}
                   aria-describedby="plan-interest-note"
-                  aria-label={`${plan.cta}. Opens email interest form only. This is not checkout and does not create an app account, dating profile, match request, or payment record.`}
+                  aria-label={`${plan.cta}. Opens email interest form only. This is not checkout and does not create an app account, member profile, match request, or payment record.`}
                   className={`pm-btn mt-auto w-full ${
                     isFeatured ? "pm-btn-primary" : "pm-btn-outline"
                   }`}
@@ -164,7 +164,7 @@ const Membership = () => {
             className="pb-3 text-sm leading-6 text-mauve"
           >
             Interest buttons open a plan-interest email only.{" "}
-            It does not create an app account, dating profile, match request,
+            It does not create an app account, member profile, match request,
             matching session, checkout step, or payment record.{" "}
             This is plan-interest email only.{" "}
             Do not include payment details, ID documents, location, or{" "}

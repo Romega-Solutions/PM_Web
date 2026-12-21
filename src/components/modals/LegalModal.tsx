@@ -84,7 +84,7 @@ const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type }) => {
         {
           title: "Launch-Stage Notice",
           content:
-            "PinayMate may offer waitlist and support access before the full mobile dating service is available in every region. App accounts, messaging, verification, and paid features are available only when they appear in the app for your region or access group.",
+            "PinayMate may offer waitlist and support access before the full mobile app is available in every region. App accounts, messaging, verification, and paid features are available only when they appear in the app for your region or access group.",
         },
         {
           title: "Information We Collect",
@@ -134,7 +134,7 @@ const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type }) => {
         {
           title: "Launch-Stage Service",
           content:
-            "PinayMate is currently preparing for public launch. Website waitlist actions, support messages, and product previews do not guarantee immediate app access, paid membership availability, app-store availability, or live dating functionality.",
+            "PinayMate is currently preparing for public launch. Website waitlist actions, support messages, and product previews do not guarantee immediate app access, paid membership availability, app-store availability, or live app features.",
         },
         {
           title: "Acceptance of Terms",
@@ -154,7 +154,7 @@ const LegalModal: React.FC<LegalModalProps> = ({ isOpen, onClose, type }) => {
         {
           title: "Prohibited Conduct",
           content:
-            "You may not use PinayMate to harass, abuse, or harm other members; post false, misleading, or fraudulent information; impersonate another person or entity; solicit money or personal information for fraudulent purposes; spam or send unsolicited commercial messages; upload inappropriate or offensive content; or engage in any illegal activities.",
+            "You may not use PinayMate to harass, abuse, or harm other members; post false, misleading, or fraudulent information; impersonate another person or entity; solicit money or personal information for fraudulent purposes; spam or send unsolicited commercial messages; upload inappropriate or offensive content; offer, request, or advertise paid companionship, escort or sexual services, or marriage or partner arrangements for money; or engage in any illegal activities.",
         },
         {
           title: "Content Ownership",

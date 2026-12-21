@@ -210,8 +210,8 @@ export function WaitlistCaptureForm({ details }: { details?: ReactNode } = {}) {
           aria-label="Sensitive details not needed for the waitlist"
           className="mt-1 text-[13px] leading-5 text-mauve"
         >
-          We will not ask for photos, ID, payment, exact location, or dating
-          profile answers from this website waitlist.
+          We will not ask for photos, ID, payment, exact location, or profile
+          answers from this website waitlist.
         </p>
 
         {shouldShowEmailFallback ? (
