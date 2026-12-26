@@ -61,7 +61,7 @@ const terms: LegalDocument = {
     },
     {
       title: "Respectful behavior",
-      body: "Members must use honest profile information, respectful messages, and clear intent. Harassment, impersonation, explicit pressure, scams, and money requests are not allowed. Do not post false or offensive content, send spam or advertising, or use PinayMate for anything illegal.",
+      body: "Members must use honest profile information, respectful messages, and clear intent. Harassment, impersonation, explicit pressure, scams, and money requests are not allowed. Do not post false or offensive content, send spam or advertising, offer, request, or advertise paid companionship, escort or sexual services, or marriage or partner arrangements for money, or use PinayMate for anything illegal.",
     },
     {
       title: "Your content",

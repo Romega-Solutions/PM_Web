@@ -13,7 +13,14 @@ describe("Legal pages", () => {
     expect(
       screen.getByText(/PinayMate is not a marriage or introduction agency/),
     ).toBeInTheDocument();
-    expect(screen.getByText(/at least 18 years old/)).toBeInTheDocument();
+    expect(
+      screen.getByText(/at least 18 years old/),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /paid companionship, escort or sexual services, or marriage or partner arrangements for money/i,
+      ),
+    ).toBeInTheDocument();
     expect(document.title).toBe("Terms of Service | PinayMate");
     expect(
       screen.getByRole("link", { name: /Read the Privacy Policy/ }),

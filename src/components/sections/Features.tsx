@@ -25,8 +25,8 @@ const steps = [
   },
   {
     when: "In the app",
-    title: "Meet and message",
-    copy: "Discover people who share your intent and start with a prompt.",
+    title: "Get to know each other",
+    copy: "Find people who share your values and start with a prompt.",
   },
 ];
 
@@ -113,7 +113,8 @@ const Features = () => {
               These are safety controls and review paths, not guarantees or
               background checks.{" "}
               Verification labels are framed as review cues.{" "}
-              Safety labels stay framed as review status.
+              Safety labels stay framed as review status.{" "}
+              Never send money to someone you have just met.
             </p>
             <a
               href={launchEmailLinks.safetyQuestion}
