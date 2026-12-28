@@ -25,7 +25,7 @@ export interface LegalDocument {
   websiteSections: LegalSection[];
 }
 
-export const LEGAL_LAST_UPDATED = "December 7, 2026";
+export const LEGAL_LAST_UPDATED = "December 26, 2026";
 
 export const LEGAL_PATHS: Record<LegalType, string> = {
   terms: "/terms",
@@ -64,6 +64,10 @@ const terms: LegalDocument = {
       body: "Members must use honest profile information, respectful messages, and clear intent. Harassment, impersonation, explicit pressure, scams, and money requests are not allowed. Do not post false or offensive content, send spam or advertising, offer, request, or advertise paid companionship, escort or sexual services, or marriage or partner arrangements for money, or use PinayMate for anything illegal.",
     },
     {
+      title: "Compliance with applicable laws",
+      body: "PinayMate operates in accordance with applicable laws of the Republic of the Philippines and applicable United States laws where relevant, and follows required safety and privacy protocols. By using PinayMate, you agree to comply with all applicable local, national, and international laws in your jurisdiction and wherever you travel or connect with other members.",
+    },
+    {
       title: "Your content",
       body: "You own the photos and words you post. You let PinayMate show and use them to run the service, for example to show your profile to other members. We may remove content that breaks these terms.",
     },
@@ -77,7 +81,7 @@ const terms: LegalDocument = {
     },
     {
       title: "Paid features",
-      body: "Any paid plan, with its price, billing, cancellation, and refund terms, will be shown before you pay. Prices shown anywhere else are for information only.",
+      body: "PinayMate is free to use during beta testing. In the future, we may introduce modest optional fees to help cover operating costs. Any paid plan, with its price, billing, cancellation, and refund terms, will be shown clearly before you pay. Prices shown anywhere else are for information only.",
     },
     {
       title: "Ending your account",
@@ -114,7 +118,7 @@ const privacy: LegalDocument = {
   sections: [
     {
       title: "What we collect",
-      body: "Your email and password (stored securely; we can't read your password), your name, age, whether you're a Filipina or a member abroad, and your city. Your photos and the profile details you add, such as work, education, and what you're looking for. Your discovery preferences, likes, passes, matches, and messages. Reports and blocks you make, and the selfie and photo ID you send for verification.",
+      body: "Your email and password (stored securely; we can't read your password), your name, age, whether you are in the Philippines or outside the Philippines, and your city. Your photos and the profile details you add, such as work, education, and what you're looking for. Your discovery preferences, likes, passes, matches, and messages. Reports and blocks you make, and the selfie and photo ID you send for verification.",
     },
     {
       title: "How we use it",

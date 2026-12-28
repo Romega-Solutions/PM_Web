@@ -9,7 +9,7 @@ describe("Legal pages", () => {
     expect(
       screen.getByRole("heading", { level: 1, name: "Terms of Service" }),
     ).toBeInTheDocument();
-    expect(screen.getByText(/December 7, 2026/)).toBeInTheDocument();
+    expect(screen.getByText(/December 26, 2026/)).toBeInTheDocument();
     expect(
       screen.getByText(/PinayMate is not a marriage or introduction agency/),
     ).toBeInTheDocument();
@@ -19,6 +19,14 @@ describe("Legal pages", () => {
     expect(
       screen.getByText(
         /paid companionship, escort or sexual services, or marriage or partner arrangements for money/i,
+      ),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/free to use during beta testing/i),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(
+        /applicable laws of the Republic of the Philippines and applicable United States laws/i,
       ),
     ).toBeInTheDocument();
     expect(document.title).toBe("Terms of Service | PinayMate");
