@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import {
   IconCircleCheck,
   IconHeartFilled,
@@ -6,7 +6,6 @@ import {
   IconMapPin,
   IconShieldCheck,
 } from "@tabler/icons-react";
-import LegalModal from "../modals/LegalModal";
 import {
   LEGAL_EMAIL,
   SUPPORT_EMAIL,
@@ -15,19 +14,6 @@ import {
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
-  const [legalModal, setLegalModal] = useState<{
-    isOpen: boolean;
-    type: "privacy" | "terms" | null;
-  }>({ isOpen: false, type: null });
-
-  const openLegalModal = (type: "privacy" | "terms") => {
-    setLegalModal({ isOpen: true, type });
-  };
-
-  const closeLegalModal = () => {
-    setLegalModal({ isOpen: false, type: null });
-  };
-
   const quickLinks = [
     { name: "Trust", href: "/#about" },
     { name: "Safety", href: "/#features" },
@@ -143,14 +129,12 @@ const Footer: React.FC = () => {
             </p>
 
             <div className="flex items-center gap-2 text-sm">
-              <button
-                type="button"
-                onClick={() => openLegalModal("privacy")}
-                aria-label="Open PinayMate privacy notice"
-                className="min-h-11 min-w-11 rounded-lg px-2 text-blush transition-colors duration-200 hover:text-white"
+              <a
+                href="/privacy"
+                className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2 text-blush transition-colors duration-200 hover:text-white"
               >
                 Privacy
-              </button>
+              </a>
               <span className="text-blush/50" aria-hidden="true">
                 •
               </span>
@@ -163,14 +147,12 @@ const Footer: React.FC = () => {
               <span className="text-blush/50" aria-hidden="true">
                 •
               </span>
-              <button
-                type="button"
-                onClick={() => openLegalModal("terms")}
-                aria-label="Open PinayMate terms notice"
-                className="min-h-11 min-w-11 rounded-lg px-2 text-blush transition-colors duration-200 hover:text-white"
+              <a
+                href="/terms"
+                className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg px-2 text-blush transition-colors duration-200 hover:text-white"
               >
                 Terms
-              </button>
+              </a>
             </div>
 
             <p className="flex items-center gap-1.5 text-sm text-blush/80">
@@ -184,14 +166,6 @@ const Footer: React.FC = () => {
           </div>
         </div>
       </footer>
-
-      {legalModal.type && (
-        <LegalModal
-          isOpen={legalModal.isOpen}
-          onClose={closeLegalModal}
-          type={legalModal.type}
-        />
-      )}
     </>
   );
 };

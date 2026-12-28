@@ -95,7 +95,8 @@ const requiredMarkers = [
   },
   {
     label: "legal safety disclaimer",
-    pattern: /do not guarantee member identity, behavior, relationship outcomes, or personal safety/i,
+    pattern:
+      /cannot guarantee another member's identity, behavior, or intent[\s\S]{0,120}Never send money, passwords, codes, or private documents/i,
   },
   {
     label: "feature section avoids safety guarantees and background-check claims",
@@ -208,9 +209,9 @@ const requiredMarkers = [
       /website waitlist and support flows collect only[\s\S]{0,260}Profile information,[\s\S]{0,220}stay inside the app access flow[\s\S]{0,260}We use website waitlist and support information/i,
   },
   {
-    label: "legal account requests use support without internal readiness wording",
+    label: "legal privacy rights route requests to support",
     pattern:
-      /request access, updates, or deletion[\s\S]{0,220}support can help route the request/i,
+      /Philippine Data Privacy Act of 2012[\s\S]{0,220}ask us to delete it\.\s+Email \$\{SUPPORT_EMAIL\}[\s\S]{0,120}National Privacy Commission/i,
   },
 ];
 
